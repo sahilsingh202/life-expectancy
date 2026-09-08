@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Life Expectancy Prediction</title>
+
+    <link
+        rel="stylesheet"
+        href="/static/css/style.css"
+    >
+
+</head>
+
+
+<body>
+
+    <div class="container">
+
+        <header>
+
+            <h1>
+                Life Expectancy Prediction
+            </h1>
+
+            <p>
+                Predict life expectancy using
+                Machine Learning
+            </p>
+
+        </header>
+
+
+        <form id="predictionForm">
+
+
+            <!-- BASIC INFORMATION -->
+
+            <section>
+
+                <h2>Basic Information</h2>
+
+                <div class="grid">
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Country Code
+                        </label>
+
+                        <input
+                            type="number"
+                            id="country"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Year
+                        </label>
+
+                        <input
+                            type="number"
+                            id="year"
+                            value="2015"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Status
+                        </label>
+
+                        <select id="status" required>
+
+                            <option value="0">
+                                Developing
+                            </option>
+
+                            <option value="1">
+                                Developed
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- HEALTH INFORMATION -->
+
+            <section>
+
+                <h2>Health Indicators</h2>
+
+                <div class="grid">
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Adult Mortality
+                        </label>
+
+                        <input
+                            type="number"
+                            step="any"
+                            id="adult_mortality"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Infant Deaths
+                        </label>
+
+                        <input
+                            type="number"
+                            step="any"
+                            id="infant_deaths"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Under-Five Deaths
+                        </label>
+
+                        <input
+                            type="number"
+                            step="any"
+                            id="under_five_deaths"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Alcohol
+                        </label>
+
+                        <input
+                            type="number"
+                            step="any"
+                            id="alcohol"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Hepatitis B
+                        </label>
+
+                        <input
+                            type="number"
+                            step="any"
+                            id="hepatitis_b"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Measles
+                        </label>
+
+                        <input
+                            type="number"
+                            step="any"
+                            id="measles"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            BMI
+                        </label>
+
+                        <input
+                            type="number"
+                            step="any"
+                            id="bmi"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Polio
+                        </label>
+
+                        <input
+                            type="number"
+                            step="any"
+                            id="polio"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Diphtheria
+                        </label>
+
+                        <input
+                            type="number"
+                            step="any"
+                            id="diphtheria"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            HIV/AIDS
+                        </label>
+
+                        <input
+                            type="number"
+                            step="any"
+                            id="hiv_aids"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- ECONOMIC INFORMATION -->
+
+            <section>
+
+                <h2>Economic & Social Indicators</h2>
+
+                <div class="grid">
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Percentage Expenditure
+                        </label>
+
+                        <input
+                            type="number"
+                            step="any"
+                            id="percentage_expenditure"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Total Expenditure
+                        </label>
+
+                        <input
+                            type="number"
+                            step="any"
+                            id="total_expenditure"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            GDP
+                        </label>
+
+                        <input
+                            type="number"
+                            step="any"
+                            id="gdp"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Population
+                        </label>
+
+                        <input
+                            type="number"
+                            step="any"
+                            id="population"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Schooling
+                        </label>
+
+                        <input
+                            type="number"
+                            step="any"
+                            id="schooling"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Income Composition
+                        </label>
+
+                        <input
+                            type="number"
+                            step="any"
+                            id="income_composition_of_resources"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Thinness 1-19 Years
+                        </label>
+
+                        <input
+                            type="number"
+                            step="any"
+                            id="thinness_1_19_years"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label>
+                            Thinness 5-9 Years
+                        </label>
+
+                        <input
+                            type="number"
+                            step="any"
+                            id="thinness_5_9_years"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <button
+                type="submit"
+                id="predictButton"
+            >
+                Predict Life Expectancy
+            </button>
+
+
+        </form>
+
+
+        <!-- RESULT -->
+
+        <div
+            id="result"
+            class="result hidden"
+        >
+
+            <h2>
+                Predicted Life Expectancy
+            </h2>
+
+            <div
+                id="predictionValue"
+                class="prediction-value"
+            >
+                --
+            </div>
+
+            <p>
+                years
+            </p>
+
+        </div>
+
+
+        <!-- ERROR -->
+
+        <div
+            id="error"
+            class="error hidden"
+        >
+        </div>
+
+
+    </div>
+
+
+    <script src="/static/js/script.js"></script>
+
+</body>
+
+</html>
