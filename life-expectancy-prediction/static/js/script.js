@@ -13,6 +13,9 @@ const predictionValue =
 const errorBox =
     document.getElementById("error");
 
+const placeholder =
+    document.getElementById("placeholder");
+
 
 form.addEventListener("submit", async function (event) {
 
@@ -24,6 +27,8 @@ form.addEventListener("submit", async function (event) {
     result.classList.add("hidden");
 
     errorBox.classList.add("hidden");
+    
+    placeholder.classList.remove("hidden");
 
 
     // Loading
@@ -216,6 +221,10 @@ form.addEventListener("submit", async function (event) {
                 "hidden"
             );
 
+            placeholder.classList.add(
+                "hidden"
+            );
+
         } else {
 
             errorBox.textContent =
@@ -223,6 +232,10 @@ form.addEventListener("submit", async function (event) {
                 "Prediction failed.";
 
             errorBox.classList.remove(
+                "hidden"
+            );
+
+            placeholder.classList.add(
                 "hidden"
             );
         }
@@ -234,6 +247,10 @@ form.addEventListener("submit", async function (event) {
             "Unable to connect to the prediction server.";
 
         errorBox.classList.remove(
+            "hidden"
+        );
+
+        placeholder.classList.add(
             "hidden"
         );
 
